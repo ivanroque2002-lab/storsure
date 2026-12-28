@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B2D5B">
+
+  <title>Public Storage Rent Increase? Calculate Your New Costs | StorSure</title>
+
+  <meta name="description" content="Did Public Storage raise your rent? Calculate your monthly and annual increase, get a free negotiation email, and compare nearby storage options with StorSure.">
+
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://teudominio.com/public-storage-rent-increase.html">
+
+  <style>
+    :root {
+      --navy: #0B2D5B;
+      --navy-dark: #071F40;
+      --blue: #2563EB;
+      --blue-light: #EFF6FF;
+      --gold: #FBBF24;
+      --gold-light: #FFFBEB;
+      --white: #FFFFFF;
+      --background: #F3F6FA;
+      --text: #172B4D;
+      --muted: #64748B;
+      --border: #DCE4EF;
+      --green: #15803D;
+      --red: #B91C1C;
+      --red-light: #FEF2F2;
+      --shadow: 0 12px 35px rgba(11, 45, 91, 0.08);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    button, input, select {
+      font: inherit;
+    }
+
+    button, a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .site-header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 17px 20px;
+    }
+
+    .header-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: white;
+      text-decoration: none;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.7px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 900;
+      font-size: 20px;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .header-note {
+      font-size: 12px;
+      color: #D8E5F8;
+      font-weight: 500;
+    }
+
+    .home-link {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .home-link:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 15%, rgba(37, 99, 235, 0.28), transparent 30%),
+        linear-gradient(135deg, var(--navy-dark), var(--navy));
+      color: white;
+      padding: 54px 20px 76px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 6vw, 48px);
+      line-height: 1.1;
+      letter-spacing: -1.7px;
+      margin: 0 auto 17px;
+      max-width: 700px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto;
+      color: #D9E5F5;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .hero-highlight {
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    .main-wrap {
+      width: min(100% - 32px, 760px);
+      margin: -38px auto 60px;
+      position: relative;
+    }
+
+    .panel {
+      background: var(--white);
+      border: 1px solid rgba(220, 228, 239, 0.8);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px;
+      margin-bottom: 22px;
+    }
+
+    .section-heading {
+      margin-bottom: 23px;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 7px;
+      color: var(--navy);
+      font-size: 23px;
+      letter-spacing: -0.6px;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .field {
+      min-width: 0;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      display: block;
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 7px;
+    }
+
+    .field-hint {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 6px;
+    }
+
+    input, select {
+      width: 100%;
+      height: 49px;
+      padding: 0 13px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+
+    input::placeholder {
+      color: #9AA8BA;
+    }
+
+    .input-money {
+      position: relative;
+    }
+
+    .input-money span {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      font-weight: 700;
+      pointer-events: none;
+    }
+
+    .input-money input {
+      padding-left: 29px;
+    }
+
+    .primary-btn {
+      width: 100%;
+      min-height: 54px;
+      border: 0;
+      border-radius: 11px;
+      background: var(--blue);
+      color: white;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 23px;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .primary-btn:hover {
+      background: #1D4ED8;
+      transform: translateY(-1px);
+    }
+
+    .primary-btn:focus-visible,
+    .copy-btn:focus-visible,
+    .affiliate-btn:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .privacy-note {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 13px;
+      text-align: center;
+    }
+
+    .error-message {
+      display: none;
+      background: var(--red-light);
+      color: var(--red);
+      border: 1px solid #FECACA;
+      padding: 12px 14px;
+      border-radius: 9px;
+      font-size: 13px;
+      margin-top: 15px;
+    }
+
+    #results {
+      display: none;
+      scroll-margin-top: 20px;
+    }
+
+    .results-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .results-icon {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      background: var(--blue-light);
+      border-radius: 12px;
+      color: var(--blue);
+      font-size: 22px;
+    }
+
+    .results-title h2 {
+      color: var(--navy);
+      font-size: 23px;
+      margin: 0;
+    }
+
+    .results-title p {
+      color: var(--muted);
+      font-size: 12px;
+      margin: 3px 0 0;
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .metric {
+      padding: 18px;
+      border-radius: 13px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+    }
+
+    .metric-label {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 7px;
+    }
+
+    .metric-value {
+      color: var(--navy);
+      font-size: 26px;
+      font-weight: 850;
+      letter-spacing: -0.8px;
+      line-height: 1.2;
+    }
+
+    .annual-card {
+      background: var(--navy);
+      color: white;
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .annual-card::after {
+      content: "$";
+      position: absolute;
+      right: 18px;
+      top: -25px;
+      color: rgba(255,255,255,0.07);
+      font-size: 145px;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .annual-label {
+      color: #D9E5F5;
+      font-size: 13px;
+      font-weight: 700;
+      position: relative;
+      z-index: 1;
+    }
+
+    .annual-value {
+      color: var(--gold);
+      font-size: clamp(35px, 8vw, 48px);
+      font-weight: 900;
+      letter-spacing: -1.5px;
+      line-height: 1.2;
+      margin: 8px 0 7px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .annual-description {
+      color: #D9E5F5;
+      font-size: 12px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .breakdown {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding: 11px 0;
+      font-size: 13px;
+    }
+
+    .breakdown:last-child {
+      border-bottom: 0;
+    }
+
+    .breakdown span:first-child {
+      color: var(--muted);
+    }
+
+    .breakdown strong {
+      color: var(--navy);
+      text-align: right;
+    }
+
+    .notice-box {
+      padding: 15px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #F8FAFC;
+      margin-top: 20px;
+    }
+
+    .notice-box.warning {
+      background: var(--gold-light);
+      border-color: #FDE68A;
+    }
+
+    .notice-box h3 {
+      font-size: 14px;
+      color: var(--navy);
+      margin: 0 0 6px;
+    }
+
+    .notice-box p {
+      color: #475569;
+      font-size: 12px;
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    .legal-disclaimer {
+      margin-top: 15px;
+      padding: 12px;
+      border-left: 3px solid var(--gold);
+      background: #FFFBEB;
+      color: #78350F;
+      font-size: 11px;
+      line-height: 1.6;
+    }
+
+    .script-panel {
+      margin-top: 22px;
+    }
+
+    .script-panel h2 {
+      color: var(--navy);
+      font-size: 21px;
+      margin: 0 0 7px;
+    }
+
+    .script-panel > p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 16px;
+    }
+
+    .script-box {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 17px;
+      color: #334155;
+      font-size: 13px;
+      line-height: 1.8;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .copy-btn {
+      width: 100%;
+      margin-top: 12px;
+      min-height: 47px;
+      border: 1px solid var(--blue);
+      background: white;
+      color: var(--blue);
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      background: var(--blue-light);
+    }
+
+    .copy-status {
+      min-height: 18px;
+      margin-top: 7px;
+      text-align: center;
+      color: var(--green);
+      font-size: 12px;
+    }
+
+    .affiliate-card {
+      background: linear-gradient(135deg, #FFF9E8, #FFFBEB);
+      border: 1px solid #FDE68A;
+      border-radius: var(--radius);
+      padding: 25px;
+      margin-top: 22px;
+      text-align: center;
+    }
+
+    .affiliate-label {
+      color: #92400E;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+
+    .affiliate-card h2 {
+      color: var(--navy);
+      font-size: 24px;
+      letter-spacing: -0.6px;
+      margin: 8px 0;
+    }
+
+    .affiliate-card p {
+      color: #57534E;
+      font-size: 13px;
+      line-height: 1.7;
+      max-width: 500px;
+      margin: 0 auto 18px;
+    }
+
+    .affiliate-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 54px;
+      width: 100%;
+      padding: 12px 16px;
+      background: var(--gold);
+      color: var(--navy-dark);
+      border-radius: 11px;
+      font-size: 14px;
+      font-weight: 900;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .affiliate-btn:hover {
+      background: #F59E0B;
+      transform: translateY(-1px);
+    }
+
+    .affiliate-disclosure {
+      display: block;
+      color: #78716C;
+      font-size: 10px;
+      margin-top: 12px;
+    }
+
+    .reset-btn {
+      display: block;
+      margin: 18px auto 0;
+      background: transparent;
+      border: 0;
+      color: var(--muted);
+      text-decoration: underline;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .faq-section {
+      margin-top: 24px;
+    }
+
+    .faq-section h2 {
+      color: var(--navy);
+      font-size: 23px;
+      margin: 0 0 16px;
+    }
+
+    .faq-item {
+      padding: 17px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-item:last-child {
+      border-bottom: 0;
+    }
+
+    .faq-item h3 {
+      color: var(--navy);
+      font-size: 15px;
+      margin: 0 0 7px;
+    }
+
+    .faq-item p {
+      color: #475569;
+      font-size: 13px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .how-section {
+      max-width: 760px;
+      margin: 0 auto 55px;
+      padding: 0 16px;
+      text-align: center;
+    }
+
+    .how-section h2 {
+      color: var(--navy);
+      font-size: 24px;
+      letter-spacing: -0.5px;
+    }
+
+    .how-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin-top: 24px;
+    }
+
+    .how-item {
+      background: white;
+      padding: 19px 13px;
+      border-radius: 13px;
+      border: 1px solid var(--border);
+    }
+
+    .how-number {
+      display: grid;
+      place-items: center;
+      width: 31px;
+      height: 31px;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+      background: var(--blue-light);
+      color: var(--blue);
+      font-weight: 900;
+      font-size: 13px;
+    }
+
+    .how-item h3 {
+      color: var(--navy);
+      font-size: 13px;
+      margin: 0 0 5px;
+    }
+
+    .how-item p {
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    footer {
+      background: var(--navy-dark);
+      color: #D9E5F5;
+      padding: 28px 20px;
+      text-align: center;
+    }
+
+    .footer-brand {
+      color: white;
+      font-weight: 800;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    footer p {
+      max-width: 650px;
+      margin: 0 auto 10px;
+      font-size: 11px;
+      line-height: 1.7;
+      color: #B9C9DE;
+    }
+
+    footer a {
+      color: #FCD34D;
+    }
+
+    .footer-copy {
+      margin-top: 17px;
+      font-size: 10px;
+      color: #8FA6C4;
+    }
+
+    @media (max-width: 600px) {
+      .site-header {
+        padding: 14px 16px;
+      }
+
+      .header-note {
+        display: none;
+      }
+
+      .header-right {
+        gap: 10px;
+      }
+
+      .hero {
+        padding: 43px 18px 66px;
+      }
+
+      .hero p {
+        font-size: 14px;
+      }
+
+      .main-wrap {
+        width: min(100% - 22px, 760px);
+      }
+
+      .panel {
+        padding: 20px 17px;
+        border-radius: 15px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
+      .field.full {
+        grid-column: auto;
+      }
+
+      .metric {
+        padding: 14px;
+      }
+
+      .metric-value {
+        font-size: 23px;
+      }
+
+      .annual-card {
+        padding: 21px;
+      }
+
+      .how-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .how-item {
+        display: flex;
+        align-items: center;
+        text-align: left;
+        gap: 12px;
+      }
+
+      .how-number {
+        flex-shrink: 0;
+        margin: 0;
+      }
+
+      .how-item h3 {
+        margin-bottom: 3px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="StorSure home">
+        <span class="brand-mark">S</span>
+        StorSure
+      </a>
+
+      <div class="header-right">
+        <span class="header-note">Public Storage Rent Increase Calculator</span>
+        <a href="index.html" class="home-link">← Home</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">Public Storage Rent Increase Help</span>
+      <h1>Did <span class="hero-highlight">Public Storage</span> Raise Your Rent?</h1>
+      <p>
+        Find out how much your Public Storage rent increase could cost
+        over a year. Calculate the difference, get a ready-to-send
+        negotiation email, and compare nearby storage options.
+      </p>
+    </div>
+  </section>
+
+  <main class="main-wrap">
+
+    <section class="panel" id="calculator">
+      <div class="section-heading">
+        <h2>Calculate Your Public Storage Rent Increase</h2>
+        <p>Enter your previous and new monthly rates to see the financial impact.</p>
+      </div>
+
+      <form id="rentForm" novalidate>
+        <div class="form-grid">
+
+          <div class="field">
+            <label for="state">Where Is Your Storage Unit?</label>
+            <select id="state" name="state" required>
+              <option value="">Select your state</option>
+              <option value="California">California</option>
+              <option value="Texas">Texas</option>
+              <option value="Florida">Florida</option>
+              <option value="New York">New York</option>
+              <option value="Pennsylvania">Pennsylvania</option>
+              <option value="Illinois">Illinois</option>
+              <option value="Ohio">Ohio</option>
+              <option value="Georgia">Georgia</option>
+              <option value="North Carolina">North Carolina</option>
+              <option value="Michigan">Michigan</option>
+              <option value="Other State">Other State</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="company">Storage Company</label>
+            <select id="company" name="company" required>
+              <option value="Public Storage" selected>Public Storage</option>
+              <option value="Extra Space Storage">Extra Space Storage</option>
+              <option value="CubeSmart">CubeSmart</option>
+              <option value="U-Haul">U-Haul</option>
+              <option value="Life Storage">Life Storage</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="oldRent">Previous Monthly Rent</label>
+            <div class="input-money">
+              <span>$</span>
+              <input type="number" id="oldRent" name="oldRent"
+                placeholder="150.00" min="0.01" max="1000000"
+                step="0.01" inputmode="decimal" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="newRent">New Monthly Rent</label>
+            <div class="input-money">
+              <span>$</span>
+              <input type="number" id="newRent" name="newRent"
+                placeholder="210.00" min="0" max="1000000"
+                step="0.01" inputmode="decimal" required>
+            </div>
+          </div>
+
+          <div class="field full">
+            <label for="noticeDays">How Many Days' Notice Did You Receive?</label>
+            <input type="number" id="noticeDays" name="noticeDays"
+              placeholder="e.g. 15" min="0" max="3650"
+              step="1" inputmode="numeric" required>
+            <span class="field-hint">
+              Enter the number of days between receiving the notice and the new rate taking effect.
+            </span>
+          </div>
+
+        </div>
+
+        <div id="formError" class="error-message" role="alert"></div>
+
+        <button type="submit" class="primary-btn">
+          Analyze My Rent Increase →
+        </button>
+
+        <div class="privacy-note">
+          <span aria-hidden="true">🔒</span>
+          No account required. Your entries stay in this browser.
+        </div>
+      </form>
+    </section>
+
+    <section id="results" aria-live="polite">
+
+      <div class="panel">
+        <div class="results-title">
+          <div class="results-icon" aria-hidden="true">↗</div>
+          <div>
+            <h2>Your Rent Increase Breakdown</h2>
+            <p id="resultSubtitle">Here's what your new rate means.</p>
+          </div>
+        </div>
+
+        <div class="metric-grid">
+          <div class="metric">
+            <div class="metric-label">Rent Increase</div>
+            <div class="metric-value" id="increasePercent">+40%</div>
+          </div>
+
+          <div class="metric">
+            <div class="metric-label">Extra Per Month</div>
+            <div class="metric-value" id="monthlyDifference">+$60</div>
+          </div>
+        </div>
+
+        <div class="annual-card">
+          <div class="annual-label" id="annualLabel">Your Extra Annual Cost</div>
+          <div class="annual-value" id="annualDifference">+$720</div>
+          <div class="annual-description" id="annualDescription">
+            That's how much more you'll pay over 12 months at the new rate.
+          </div>
+        </div>
+
+        <div class="breakdown">
+          <span>Previous monthly rent</span>
+          <strong id="displayOldRent">$150.00</strong>
+        </div>
+
+        <div class="breakdown">
+          <span>New monthly rent</span>
+          <strong id="displayNewRent">$210.00</strong>
+        </div>
+
+        <div class="breakdown">
+          <span>Estimated new annual rent</span>
+          <strong id="displayAnnualRent">$2,520.00</strong>
+        </div>
+
+        <div class="notice-box" id="noticeBox">
+          <h3 id="noticeTitle">Notice Period</h3>
+          <p id="noticeText"></p>
+        </div>
+
+        <div class="notice-box" id="stateBox">
+          <h3 id="stateTitle">State Information</h3>
+          <p id="stateText"></p>
+        </div>
+
+        <div class="legal-disclaimer">
+          <strong>Informational purposes only — not legal advice.</strong>
+          StorSure does not determine whether a rent increase is legal.
+          Notice requirements and contract terms vary by state, locality,
+          and rental agreement. Review your lease and consult a qualified
+          professional if you need legal guidance.
+        </div>
+      </div>
+
+      <div class="panel script-panel">
+        <h2>Your Negotiation Email</h2>
+        <p>
+          Use this polite but firm message to ask Public Storage
+          for a better rate.
+        </p>
+
+        <div class="script-box" id="emailScript"></div>
+
+        <button type="button" class="copy-btn" id="copyButton">
+          Copy Script
+        </button>
+
+        <div class="copy-status" id="copyStatus" role="status"></div>
+      </div>
+
+      <div class="affiliate-card">
+        <span class="affiliate-label">Explore Your Options</span>
+        <h2>Don't Overpay Next Year</h2>
+        <p>
+          Your current Public Storage rate isn't your only option.
+          Compare nearby storage facilities, check available offers,
+          and see whether switching could help you lower your storage costs.
+        </p>
+
+        <a
+          href="#affiliate-link"
+          class="affiliate-btn"
+          id="affiliateButton"
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+        >
+          Compare Nearby Units &amp; Lock In a Lower Rate →
+        </a>
+
+        <span class="affiliate-disclosure">
+          We may earn a commission if you use certain links. This does not
+          affect the price you pay.
+        </span>
+      </div>
+
+      <button type="button" class="reset-btn" id="resetButton">
+        ← Calculate Another Rent Increase
+      </button>
+
+    </section>
+
+    <section class="panel faq-section" aria-labelledby="faqHeading">
+      <h2 id="faqHeading">Public Storage Rent Increase: FAQs</h2>
+
+      <div class="faq-item">
+        <h3>Why did Public Storage raise my rent?</h3>
+        <p>
+          Storage operators may adjust rental rates based on factors such
+          as local demand, operating costs, facility conditions, and
+          pricing policies. Your specific agreement and any applicable
+          requirements determine how a rate change is handled. Contact
+          your facility and ask for an explanation of the new rate.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I negotiate a rent increase with Public Storage?</h3>
+        <p>
+          You can ask Public Storage to review your rate. It may help to
+          compare advertised prices for similar units nearby and explain
+          that you would prefer to remain a customer at a competitive rate.
+          Any discount or rate adjustment is subject to the company's
+          decision and the terms offered to you.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How much notice does Public Storage have to give before raising my rent?</h3>
+        <p>
+          The applicable notice requirements can depend on your rental
+          agreement, location, and current state or local rules. There
+          is no single 30-day rule that should be assumed to apply to
+          every self-storage rental. Check your agreement and confirm
+          the applicable requirements for your location.
+        </p>
+      </div>
+
+      <div class="legal-disclaimer">
+        <strong>Informational purposes only — not legal advice.</strong>
+        This FAQ is general information, not a statement about the
+        legality of any particular Public Storage rent increase.
+      </div>
+    </section>
+
+  </main>
+
+  <section class="how-section">
+    <h2>A Smarter Way to Handle Storage Increases</h2>
+
+    <div class="how-grid">
+      <div class="how-item">
+        <div class="how-number">1</div>
+        <div>
+          <h3>Know Your Numbers</h3>
+          <p>See the monthly and annual impact of your new storage rate.</p>
+        </div>
+      </div>
+
+      <div class="how-item">
+        <div class="how-number">2</div>
+        <div>
+          <h3>Ask for a Better Deal</h3>
+          <p>Get a negotiation email you can copy and send right away.</p>
+        </div>
+      </div>
+
+      <div class="how-item">
+        <div class="how-number">3</div>
+        <div>
+          <h3>Compare Your Options</h3>
+          <p>Explore other facilities before committing to a higher rate.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-brand">StorSure</div>
+
+    <p>
+      StorSure is an independent informational tool. It is not affiliated
+      with or endorsed by Public Storage, Extra Space Storage, CubeSmart,
+      U-Haul, Life Storage, or any other storage operator.
+    </p>
+
+    <p>
+      Calculations are estimates based on the information you enter.
+      This website does not provide legal, financial, or professional advice.
+      Always review your rental agreement and confirm pricing directly
+      with storage providers.
+    </p>
+
+    <p>
+      Some links may be affiliate links. StorSure may receive compensation
+      when you use them.
+    </p>
+
+    <div class="footer-copy">
+      © <span id="currentYear"></span> StorSure. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    "use strict";
+
+    const rentForm = document.getElementById("rentForm");
+    const resultsSection = document.getElementById("results");
+    const formError = document.getElementById("formError");
+    const copyButton = document.getElementById("copyButton");
+    const copyStatus = document.getElementById("copyStatus");
+    const resetButton = document.getElementById("resetButton");
+
+    const currency = new Intl.NumberFormat("en-US", {
+      style: "currency",
+      currency: "USD",
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2
+    });
+
+    const currencyWhole = new Intl.NumberFormat("en-US", {
+      style: "currency",
+      currency: "USD",
+      maximumFractionDigits: 0
+    });
+
+    let generatedScript = "";
+
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+
+    function formatCurrency(value) {
+      return currency.format(value);
+    }
+
+    function formatSignedCurrency(value) {
+      const sign = value > 0 ? "+" : value < 0 ? "−" : "";
+      return sign + currency.format(Math.abs(value));
+    }
+
+    function formatSignedWholeCurrency(value) {
+      const sign = value > 0 ? "+" : value < 0 ? "−" : "";
+      return sign + currencyWhole.format(Math.abs(value));
+    }
+
+    function formatSignedPercent(value) {
+      const sign = value > 0 ? "+" : value < 0 ? "−" : "";
+      return sign + Math.abs(value).toFixed(1) + "%";
+    }
+
+    function showError(message) {
+      formError.textContent = message;
+      formError.style.display = "block";
+    }
+
+    function clearError() {
+      formError.textContent = "";
+      formError.style.display = "none";
+    }
+
+    function getStateInformation(state) {
+      const information = {
+        "California": {
+          title: "California Notice & Rental Agreement Note",
+          text:
+            "California has specific consumer and self-storage rules, " +
+            "but the rules that apply depend on the facility, agreement, " +
+            "and circumstances. Do not assume that a 30-day notice rule " +
+            "automatically applies to every self-storage rate change. " +
+            "Review your rental agreement and check current California " +
+            "law or consult a qualified professional if needed."
+        },
+
+        "New York": {
+          title: "New York Notice & Rental Agreement Note",
+          text:
+            "New York requirements can depend on the applicable law, " +
+            "location, and terms of your self-storage agreement. " +
+            "A residential rent-increase rule should not automatically " +
+            "be assumed to apply to a self-storage unit. Review your " +
+            "agreement and check current state and local requirements."
+        },
+
+        "Other": {
+          title: "State & Local Requirements",
+          text:
+            "Self-storage rent and notice requirements can vary by state, " +
+            "locality, and rental agreement. Check your contract and " +
+            "applicable local rules before drawing conclusions about " +
+            "whether a rate change is permitted."
+        }
+      };
+
+      return information[state] || information["Other"];
+    }
+
+    function generateNegotiationEmail(data) {
+      const oldRent = formatCurrency(data.oldRent);
+      const newRent = formatCurrency(data.newRent);
+      const difference = formatCurrency(
+        Math.abs(data.newRent - data.oldRent)
+      );
+
+      const direction = data.newRent > data.oldRent
+        ? "increase"
+        : "rate change";
+
+      const greeting = data.company === "Other"
+        ? "Hello Management Team,"
+        : `Hello ${data.company} Team,`;
+
+      return (
+`Subject: Request to Review My Storage Rental Rate
+
+${greeting}
+
+I'm reaching out about the recent ${direction} on my storage unit.
+
+My previous monthly rate was ${oldRent}, and my new monthly rate is ${newRent}. This is a difference of ${difference} per month.
+
+I've also noticed that comparable storage units in the area are being advertised at lower rates for new customers. As a current customer in good standing, I'd prefer to stay with your facility rather than go through the inconvenience of moving my belongings elsewhere.
+
+Would you be willing to review my account and offer a rate closer to the current advertised street rates? I'd appreciate your consideration of one of the following options:
+
+- A discounted monthly rate closer to my previous price or current advertised rates.
+- A temporary rate freeze or promotional rate.
+- A customer retention offer that makes staying with your facility a competitive option.
+
+I'd also appreciate it if you could confirm whether any current promotions or lower rates are available for existing customers.
+
+I'm comparing my options in the area, but I would be happy to remain a customer if we can agree on a more competitive monthly rate.
+
+Thank you for your time. I look forward to hearing from you.
+
+Best regards,
+[Your Name]
+[Unit Number / Account Number]`
+      );
+    }
+
+    function renderNoticeInformation(days) {
+      const noticeBox = document.getElementById("noticeBox");
+      const noticeTitle = document.getElementById("noticeTitle");
+      const noticeText = document.getElementById("noticeText");
+
+      if (days < 30) {
+        noticeBox.classList.add("warning");
+
+        noticeTitle.textContent = "Your Notice Was Under 30 Days";
+
+        noticeText.textContent =
+          `You entered ${days} day(s) of notice. This is a reason to ` +
+          "review your rental agreement and check the applicable notice " +
+          "requirements. A period under 30 days does not, by itself, " +
+          "prove that your storage provider violated the contract or the law.";
+      } else {
+        noticeBox.classList.remove("warning");
+
+        noticeTitle.textContent = "Your Notice Period";
+
+        noticeText.textContent =
+          `You entered ${days} day(s) of notice. Compare this with the ` +
+          "notice period stated in your rental agreement and any applicable " +
+          "state or local requirements. This calculator cannot determine " +
+          "whether the notice was legally sufficient.";
+      }
+    }
+
+    function renderStateInformation(state) {
+      const info = getStateInformation(state);
+
+      document.getElementById("stateTitle").textContent = info.title;
+      document.getElementById("stateText").textContent = info.text;
+    }
+
+    function analyzeRentIncrease(data) {
+      const monthlyDifference = data.newRent - data.oldRent;
+      const increasePercent =
+        (monthlyDifference / data.oldRent) * 100;
+
+      const annualDifference = monthlyDifference * 12;
+      const annualNewRent = data.newRent * 12;
+
+      document.getElementById("increasePercent").textContent =
+        formatSignedPercent(increasePercent);
+
+      document.getElementById("monthlyDifference").textContent =
+        formatSignedCurrency(monthlyDifference) + "/mo";
+
+      document.getElementById("displayOldRent").textContent =
+        formatCurrency(data.oldRent);
+
+      document.getElementById("displayNewRent").textContent =
+        formatCurrency(data.newRent);
+
+      document.getElementById("displayAnnualRent").textContent =
+        formatCurrency(annualNewRent);
+
+      const annualLabel = document.getElementById("annualLabel");
+      const annualValue = document.getElementById("annualDifference");
+      const annualDescription =
+        document.getElementById("annualDescription");
+
+      annualValue.textContent = formatSignedWholeCurrency(annualDifference);
+      annualValue.classList.toggle("negative", annualDifference < 0);
+
+      if (monthlyDifference > 0) {
+        annualLabel.textContent = "Your Extra Annual Cost";
+        annualDescription.textContent =
+          `At this rate, you'll pay ${formatCurrency(annualDifference)} ` +
+          "more over 12 months compared with your previous rent.";
+      } else if (monthlyDifference < 0) {
+        annualLabel.textContent = "Your Estimated Annual Savings";
+        annualDescription.textContent =
+          `At this rate, you'll pay ${formatCurrency(Math.abs(annualDifference))} ` +
+          "less over 12 months compared with your previous rent.";
+      } else {
+        annualLabel.textContent = "No Change in Annual Cost";
+        annualDescription.textContent =
+          "Your new monthly rent matches your previous monthly rent.";
+      }
+
+      document.getElementById("resultSubtitle").textContent =
+        `${data.company} · ${data.state}`;
+
+      renderNoticeInformation(data.noticeDays);
+      renderStateInformation(data.state);
+
+      generatedScript = generateNegotiationEmail(data);
+      document.getElementById("emailScript").textContent = generatedScript;
+
+      copyStatus.textContent = "";
+      copyButton.textContent = "Copy Script";
+
+      resultsSection.style.display = "block";
+
+      resultsSection.scrollIntoView({
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+          ? "auto"
+          : "smooth",
+        block: "start"
+      });
+    }
+
+    rentForm.addEventListener("submit", function(event) {
+      event.preventDefault();
+      clearError();
+
+      const state = document.getElementById("state").value;
+      const company = document.getElementById("company").value;
+      const oldRent = Number(document.getElementById("oldRent").value);
+      const newRent = Number(document.getElementById("newRent").value);
+      const noticeDays = Number(document.getElementById("noticeDays").value);
+
+      if (!state || !company) {
+        showError("Please select your state and storage company.");
+        return;
+      }
+
+      if (
+        !Number.isFinite(oldRent) ||
+        !Number.isFinite(newRent) ||
+        oldRent <= 0 ||
+        newRent < 0 ||
+        oldRent > 1000000 ||
+        newRent > 1000000
+      ) {
+        showError(
+          "Please enter valid rent amounts. Previous rent must be greater than $0."
+        );
+        return;
+      }
+
+      if (
+        !Number.isInteger(noticeDays) ||
+        noticeDays < 0 ||
+        noticeDays > 3650
+      ) {
+        showError(
+          "Please enter a valid notice period between 0 and 3,650 days."
+        );
+        return;
+      }
+
+      analyzeRentIncrease({
+        state,
+        company,
+        oldRent,
+        newRent,
+        noticeDays
+      });
+    });
+
+    async function copyScript() {
+      if (!generatedScript) return;
+
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(generatedScript);
+        } else {
+          const temporaryTextArea = document.createElement("textarea");
+          temporaryTextArea.value = generatedScript;
+          temporaryTextArea.style.position = "fixed";
+          temporaryTextArea.style.opacity = "0";
+
+          document.body.appendChild(temporaryTextArea);
+          temporaryTextArea.focus();
+          temporaryTextArea.select();
+
+          const successful = document.execCommand("copy");
+          temporaryTextArea.remove();
+
+          if (!successful) {
+            throw new Error("Copy command failed");
+          }
+        }
+
+        copyButton.textContent = "Copied!";
+        copyStatus.textContent = "Your negotiation email has been copied.";
+      } catch (error) {
+        copyStatus.textContent =
+          "Unable to copy automatically. Please select and copy the text manually.";
+
+        copyButton.textContent = "Try Copying Again";
+      }
+    }
+
+    copyButton.addEventListener("click", copyScript);
+
+    resetButton.addEventListener("click", function() {
+      rentForm.reset();
+
+      document.getElementById("company").value = "Public Storage";
+
+      clearError();
+      resultsSection.style.display = "none";
+      generatedScript = "";
+
+      copyStatus.textContent = "";
+      copyButton.textContent = "Copy Script";
+
+      document.getElementById("calculator").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+    });
+  </script>
+
+</body>
+</html>
