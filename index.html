@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0B2D5B">
-  <meta name="description" content="Find out what your self-storage rent increase really costs. Calculate your annual increase and get a free negotiation email you can send to your storage company.">
+  <meta name="description" content="Find out what your self-storage rent increase really costs. Calculate your annual increase, check if switching pays off, and get a free negotiation email.">
   <title>StorSure — Know What You're Really Paying</title>
 
   <style>
@@ -332,6 +332,10 @@
       margin-bottom: 14px;
     }
 
+    .metric-grid.three-col {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
     .metric {
       padding: 18px;
       border-radius: 13px;
@@ -354,8 +358,16 @@
       line-height: 1.2;
     }
 
+    .metric-value.positive {
+      color: var(--green);
+    }
+
     .metric-value.negative {
       color: var(--green);
+    }
+
+    .metric-value.alert {
+      color: var(--red);
     }
 
     .annual-card {
@@ -461,6 +473,58 @@
       color: #78350F;
       font-size: 11px;
       line-height: 1.6;
+    }
+
+    .breakeven-panel {
+      margin-top: 22px;
+    }
+
+    .breakeven-panel h2 {
+      color: var(--navy);
+      font-size: 21px;
+      margin: 0 0 7px;
+    }
+
+    .breakeven-panel > p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 18px;
+    }
+
+    .breakeven-output {
+      display: none;
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .verdict-box {
+      padding: 14px 16px;
+      border-radius: 11px;
+      font-size: 13px;
+      line-height: 1.6;
+      margin-top: 12px;
+      border: 1px solid var(--border);
+      background: #F8FAFC;
+      color: var(--text);
+    }
+
+    .verdict-box.good {
+      background: var(--green-light);
+      border-color: #BBF7D0;
+      color: #14532D;
+    }
+
+    .verdict-box.caution {
+      background: var(--gold-light);
+      border-color: #FDE68A;
+      color: #78350F;
+    }
+
+    .verdict-box.bad {
+      background: var(--red-light);
+      border-color: #FECACA;
+      color: #7F1D1D;
     }
 
     .script-panel {
@@ -708,6 +772,10 @@
         grid-column: auto;
       }
 
+      .metric-grid.three-col {
+        grid-template-columns: 1fr;
+      }
+
       .metric {
         padding: 14px;
       }
@@ -771,9 +839,9 @@
       <span class="eyebrow">Take control of your storage costs</span>
       <h1>Your Storage Rent Just Went Up. <span class="hero-highlight">Now What?</span></h1>
       <p>
-        Find out how much that increase will cost you over a year.
-        Get a ready-to-send negotiation email and explore your options
-        before paying more than you need to.
+        Find out how much that increase will cost you over a year,
+        see whether moving to a cheaper unit actually pays off,
+        and get a ready-to-send negotiation email.
       </p>
     </div>
   </section>
@@ -930,11 +998,68 @@
         </div>
       </div>
 
+      <div class="panel breakeven-panel">
+        <h2>Should You Switch? Calculate Your Break-Even</h2>
+        <p>
+          Moving takes time and money. Enter a competing facility's monthly rate
+          and your estimated moving costs to see if switching is actually worth it.
+        </p>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="competitorRent">Competing Facility Monthly Rate</label>
+            <div class="input-money">
+              <span>$</span>
+              <input type="number" id="competitorRent"
+                placeholder="e.g. 140.00" min="0" max="1000000"
+                step="0.01" inputmode="decimal">
+            </div>
+            <span class="field-hint">
+              Check advertised street rates for a similar unit size nearby.
+            </span>
+          </div>
+
+          <div class="field">
+            <label for="movingCost">Estimated Total Moving Cost</label>
+            <div class="input-money">
+              <span>$</span>
+              <input type="number" id="movingCost"
+                placeholder="e.g. 150.00" value="150" min="0" max="100000"
+                step="1" inputmode="decimal">
+            </div>
+            <span class="field-hint">
+              Include moving truck rental, gas, new lock, or help if needed.
+            </span>
+          </div>
+        </div>
+
+        <div id="breakevenOutput" class="breakeven-output">
+          <div class="metric-grid three-col">
+            <div class="metric">
+              <div class="metric-label">Monthly Savings</div>
+              <div class="metric-value" id="beMonthlySavings">$0</div>
+            </div>
+
+            <div class="metric">
+              <div class="metric-label">Break-Even Point</div>
+              <div class="metric-value" id="beMonths">—</div>
+            </div>
+
+            <div class="metric">
+              <div class="metric-label">1st-Year Net Savings</div>
+              <div class="metric-value" id="beNetSavings">$0</div>
+            </div>
+          </div>
+
+          <div id="beVerdict" class="verdict-box"></div>
+        </div>
+      </div>
+
       <div class="panel script-panel">
         <h2>Your Negotiation Email</h2>
         <p>
           Use this polite but firm message to ask your storage provider
-          for a better rate.
+          for a better rate before you decide to move.
         </p>
 
         <div class="script-box" id="emailScript"></div>
@@ -951,7 +1076,7 @@
         <h2>Don't Overpay Next Year</h2>
         <p>
           Your current rate isn't your only option. Compare nearby storage
-          facilities, check available offers, and see whether switching
+          facilities, check available move-in specials, and see whether switching
           could help you lower your storage costs.
         </p>
 
@@ -993,16 +1118,16 @@
       <div class="how-item">
         <div class="how-number">2</div>
         <div>
-          <h3>Ask for a Better Deal</h3>
-          <p>Get a negotiation email you can copy and send right away.</p>
+          <h3>Check Your Break-Even</h3>
+          <p>Find out if moving to a cheaper unit pays off after truck costs.</p>
         </div>
       </div>
 
       <div class="how-item">
         <div class="how-number">3</div>
         <div>
-          <h3>Compare Your Options</h3>
-          <p>Explore other facilities before committing to a higher rate.</p>
+          <h3>Negotiate or Switch</h3>
+          <p>Send a proven negotiation email or compare nearby units.</p>
         </div>
       </div>
     </div>
@@ -1049,6 +1174,14 @@
     const copyStatus = document.getElementById("copyStatus");
     const resetButton = document.getElementById("resetButton");
 
+    const competitorRentInput = document.getElementById("competitorRent");
+    const movingCostInput = document.getElementById("movingCost");
+    const breakevenOutput = document.getElementById("breakevenOutput");
+    const beMonthlySavings = document.getElementById("beMonthlySavings");
+    const beMonths = document.getElementById("beMonths");
+    const beNetSavings = document.getElementById("beNetSavings");
+    const beVerdict = document.getElementById("beVerdict");
+
     const currency = new Intl.NumberFormat("en-US", {
       style: "currency",
       currency: "USD",
@@ -1063,6 +1196,7 @@
     });
 
     let generatedScript = "";
+    let currentNewRent = 0;
 
     document.getElementById("currentYear").textContent =
       new Date().getFullYear();
@@ -1211,12 +1345,88 @@ Best regards,
       document.getElementById("stateText").textContent = info.text;
     }
 
+    function updateBreakEven() {
+      const compVal = competitorRentInput.value.trim();
+      const moveVal = movingCostInput.value.trim();
+
+      if (compVal === "" || currentNewRent <= 0) {
+        breakevenOutput.style.display = "none";
+        return;
+      }
+
+      const competitorRent = Number(compVal);
+      const movingCost = moveVal === "" ? 0 : Number(moveVal);
+
+      if (
+        !Number.isFinite(competitorRent) ||
+        !Number.isFinite(movingCost) ||
+        competitorRent < 0 ||
+        movingCost < 0
+      ) {
+        breakevenOutput.style.display = "none";
+        return;
+      }
+
+      const monthlySavings = currentNewRent - competitorRent;
+      const annualGrossSavings = monthlySavings * 12;
+      const firstYearNetSavings = annualGrossSavings - movingCost;
+
+      breakevenOutput.style.display = "block";
+
+      beMonthlySavings.classList.remove("positive", "alert");
+      beNetSavings.classList.remove("positive", "alert");
+      beVerdict.classList.remove("good", "caution", "bad");
+
+      if (monthlySavings <= 0) {
+        beMonthlySavings.textContent = formatSignedCurrency(monthlySavings) + "/mo";
+        beMonthlySavings.classList.add("alert");
+        beMonths.textContent = "Never";
+        beNetSavings.textContent = formatSignedWholeCurrency(firstYearNetSavings);
+        beNetSavings.classList.add("alert");
+
+        beVerdict.classList.add("bad");
+        beVerdict.innerHTML =
+          `<strong>Switching doesn't pay off at this price.</strong> ` +
+          `The competing unit is not cheaper than your new rate of ${formatCurrency(currentNewRent)}/month. ` +
+          `Try negotiating with your current facility first or look for lower rates nearby.`;
+        return;
+      }
+
+      beMonthlySavings.textContent = "+" + formatCurrency(monthlySavings) + "/mo";
+      beMonthlySavings.classList.add("positive");
+
+      const monthsToBreakEven = movingCost === 0 ? 0 : movingCost / monthlySavings;
+      beMonths.textContent =
+        monthsToBreakEven === 0
+          ? "Immediate"
+          : monthsToBreakEven.toFixed(1) + " mos";
+
+      beNetSavings.textContent = formatSignedWholeCurrency(firstYearNetSavings);
+
+      if (firstYearNetSavings > 0) {
+        beNetSavings.classList.add("positive");
+        beVerdict.classList.add("good");
+        beVerdict.innerHTML =
+          `<strong>Switching pays off.</strong> You'll cover your ${formatCurrency(movingCost)} ` +
+          `moving costs in <strong>${monthsToBreakEven === 0 ? "day one" : monthsToBreakEven.toFixed(1) + " months"}</strong> ` +
+          `and come out <strong>${formatCurrency(firstYearNetSavings)} ahead</strong> over your first 12 months. ` +
+          `Keep in mind that new facilities may also raise rates after an introductory period.`;
+      } else {
+        beNetSavings.classList.add("alert");
+        beVerdict.classList.add("caution");
+        beVerdict.innerHTML =
+          `<strong>It takes over a year to break even.</strong> Even though you'd save ` +
+          `${formatCurrency(monthlySavings)}/month, your ${formatCurrency(movingCost)} moving costs ` +
+          `would take <strong>${monthsToBreakEven.toFixed(1)} months</strong> to recover. ` +
+          `Negotiating with your current facility is likely your best first move.`;
+      }
+    }
+
     function analyzeRentIncrease(data) {
+      currentNewRent = data.newRent;
+
       const monthlyDifference = data.newRent - data.oldRent;
-
-      const increasePercent =
-        (monthlyDifference / data.oldRent) * 100;
-
+      const increasePercent = (monthlyDifference / data.oldRent) * 100;
       const annualDifference = monthlyDifference * 12;
       const annualNewRent = data.newRent * 12;
 
@@ -1245,19 +1455,16 @@ Best regards,
 
       if (monthlyDifference > 0) {
         annualLabel.textContent = "Your Extra Annual Cost";
-
         annualDescription.textContent =
           `At this rate, you'll pay ${formatCurrency(annualDifference)} ` +
           "more over 12 months compared with your previous rent.";
       } else if (monthlyDifference < 0) {
         annualLabel.textContent = "Your Estimated Annual Savings";
-
         annualDescription.textContent =
           `At this rate, you'll pay ${formatCurrency(Math.abs(annualDifference))} ` +
           "less over 12 months compared with your previous rent.";
       } else {
         annualLabel.textContent = "No Change in Annual Cost";
-
         annualDescription.textContent =
           "Your new monthly rent matches your previous monthly rent.";
       }
@@ -1267,11 +1474,10 @@ Best regards,
 
       renderNoticeInformation(data.noticeDays);
       renderStateInformation(data.state);
+      updateBreakEven();
 
       generatedScript = generateNegotiationEmail(data);
-
-      document.getElementById("emailScript").textContent =
-        generatedScript;
+      document.getElementById("emailScript").textContent = generatedScript;
 
       copyStatus.textContent = "";
       copyButton.textContent = "Copy Script";
@@ -1292,18 +1498,9 @@ Best regards,
 
       const state = document.getElementById("state").value;
       const company = document.getElementById("company").value;
-
-      const oldRent = Number(
-        document.getElementById("oldRent").value
-      );
-
-      const newRent = Number(
-        document.getElementById("newRent").value
-      );
-
-      const noticeDays = Number(
-        document.getElementById("noticeDays").value
-      );
+      const oldRent = Number(document.getElementById("oldRent").value);
+      const newRent = Number(document.getElementById("newRent").value);
+      const noticeDays = Number(document.getElementById("noticeDays").value);
 
       if (!state || !company) {
         showError("Please select your state and storage company.");
@@ -1335,16 +1532,17 @@ Best regards,
         return;
       }
 
-      const data = {
+      analyzeRentIncrease({
         state: state,
         company: company,
         oldRent: oldRent,
         newRent: newRent,
         noticeDays: noticeDays
-      };
-
-      analyzeRentIncrease(data);
+      });
     });
+
+    competitorRentInput.addEventListener("input", updateBreakEven);
+    movingCostInput.addEventListener("input", updateBreakEven);
 
     async function copyScript() {
       if (!generatedScript) return;
@@ -1354,7 +1552,6 @@ Best regards,
           await navigator.clipboard.writeText(generatedScript);
         } else {
           const temporaryTextArea = document.createElement("textarea");
-
           temporaryTextArea.value = generatedScript;
           temporaryTextArea.style.position = "fixed";
           temporaryTextArea.style.opacity = "0";
@@ -1376,7 +1573,6 @@ Best regards,
       } catch (error) {
         copyStatus.textContent =
           "Unable to copy automatically. Please select and copy the text manually.";
-
         copyButton.textContent = "Try Copying Again";
       }
     }
@@ -1386,6 +1582,11 @@ Best regards,
     resetButton.addEventListener("click", function() {
       rentForm.reset();
       clearError();
+
+      competitorRentInput.value = "";
+      movingCostInput.value = "150";
+      breakevenOutput.style.display = "none";
+      currentNewRent = 0;
 
       resultsSection.style.display = "none";
       generatedScript = "";
